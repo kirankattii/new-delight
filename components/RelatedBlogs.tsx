@@ -30,7 +30,7 @@ export default function RelatedBlogs({ currentBlog, relatedBlogs }: RelatedBlogs
             <div className="flex gap-3">
               <div className="relative w-16 h-16 flex-shrink-0 rounded-lg overflow-hidden">
                 <Image
-                  src={`http://localhost:1337${blog.desktopCoverImage.url}`}
+                  src={`https://delightserver.onrender.com${blog.desktopCoverImage.url}`}
                   alt={blog.title}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-200"

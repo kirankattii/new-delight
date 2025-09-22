@@ -20,7 +20,7 @@ export default function BlogCard({ blog, delay = 0 }: BlogCardProps) {
         {/* Desktop Image */}
         {blog.desktopCoverImage && (
           <Image
-            src={`http://localhost:1337${blog.desktopCoverImage.url}`}
+            src={`https://delightserver.onrender.com${blog.desktopCoverImage.url}`}
             alt={blog.title}
             fill
             className="object-cover hidden lg:block"
@@ -31,7 +31,7 @@ export default function BlogCard({ blog, delay = 0 }: BlogCardProps) {
         {/* Tablet Image */}
         {blog.tabCoverImage && (
           <Image
-            src={`http://localhost:1337${blog.tabCoverImage.url}`}
+            src={`https://delightserver.onrender.com${blog.tabCoverImage.url}`}
             alt={blog.title}
             fill
             className="object-cover hidden md:block lg:hidden"
@@ -42,7 +42,7 @@ export default function BlogCard({ blog, delay = 0 }: BlogCardProps) {
         {/* Mobile Image */}
         {blog.mobileCoverImage && (
           <Image
-            src={`http://localhost:1337${blog.mobileCoverImage.url}`}
+            src={`https://delightserver.onrender.com${blog.mobileCoverImage.url}`}
             alt={blog.title}
             fill
             className="object-cover block md:hidden"
@@ -53,7 +53,7 @@ export default function BlogCard({ blog, delay = 0 }: BlogCardProps) {
         {/* Fallback to desktop image if mobile/tablet images are not available */}
         {!blog.mobileCoverImage && !blog.tabCoverImage && blog.desktopCoverImage && (
           <Image
-            src={`http://localhost:1337${blog.desktopCoverImage.url}`}
+            src={`https://delightserver.onrender.com${blog.desktopCoverImage.url}`}
             alt={blog.title}
             fill
             className="object-cover"

@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: BlogPostPageProps): Promise<M
 
     // Determine the best image for social sharing (prefer desktop, fallback to tablet, then mobile)
     const socialImage = blog.desktopCoverImage || blog.tabCoverImage || blog.mobileCoverImage;
-    const socialImageUrl = socialImage ? `http://localhost:1337${socialImage.url}` : '';
+    const socialImageUrl = socialImage ? `https://delightserver.onrender.com${socialImage.url}` : '';
 
     return {
       title: blog.seo.metaTitle,
@@ -100,7 +100,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {/* Desktop Image */}
             {blog.desktopCoverImage && (
               <Image
-                src={`http://localhost:1337${blog.desktopCoverImage.url}`}
+                src={`https://delightserver.onrender.com${blog.desktopCoverImage.url}`}
                 alt={blog.title}
                 fill
                 className="object-cover hidden lg:block"
@@ -112,7 +112,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {/* Tablet Image */}
             {blog.tabCoverImage && (
               <Image
-                src={`http://localhost:1337${blog.tabCoverImage.url}`}
+                src={`https://delightserver.onrender.com${blog.tabCoverImage.url}`}
                 alt={blog.title}
                 fill
                 className="object-cover hidden md:block lg:hidden"
@@ -124,7 +124,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {/* Mobile Image */}
             {blog.mobileCoverImage && (
               <Image
-                src={`http://localhost:1337${blog.mobileCoverImage.url}`}
+                src={`https://delightserver.onrender.com${blog.mobileCoverImage.url}`}
                 alt={blog.title}
                 fill
                 className="object-cover block md:hidden"
@@ -136,7 +136,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             {/* Fallback to desktop image if mobile/tablet images are not available */}
             {!blog.mobileCoverImage && !blog.tabCoverImage && blog.desktopCoverImage && (
               <Image
-                src={`http://localhost:1337${blog.desktopCoverImage.url}`}
+                src={`https://delightserver.onrender.com${blog.desktopCoverImage.url}`}
                 alt={blog.title}
                 fill
                 className="object-cover"
@@ -211,7 +211,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                               {content.ImageBlock.map((image) => (
                                 <div key={image.id} className="relative h-64 w-full overflow-hidden rounded-lg">
                                   <Image
-                                    src={`http://localhost:1337${image.url}`}
+                                    src={`https://delightserver.onrender.com${image.url}`}
                                     alt={image.alternativeText || blog.title}
                                     fill
                                     className="object-cover"

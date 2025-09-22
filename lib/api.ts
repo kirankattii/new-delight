@@ -1,6 +1,6 @@
 // Centralized API helper for Strapi backend
-const API_BASE_URL = 'http://localhost:1337/api';
-const MEDIA_BASE_URL = 'http://localhost:1337';
+const API_BASE_URL = 'https://delightserver.onrender.com/api';
+const MEDIA_BASE_URL = 'https://delightserver.onrender.com';
 
 // Helper function to get full image URL
 export function getImageUrl(url: string | undefined): string {
